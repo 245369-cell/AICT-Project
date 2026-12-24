@@ -9,3 +9,8 @@ A campus library book finder website built for the AICT course project.
 - Dark and light mode
 - Image slider
 - Contact form validation
+
+## Project Objectives
+- Apply HTML, CSS and JavaScript to build a responsive front end.
+- Practise version control with Git and GitHub.
+- Use AI tools responsibly to improve documentation.
