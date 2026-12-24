@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Books | ShelfFinder</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">ShelfFinder</a>
+  <button id="menu" aria-expanded="false">Menu</button>
+  <nav id="nav"><a href="index.html">Home</a><a href="books.html" aria-current=page>Books</a><a href="contact.html">Contact</a><button id="theme">Dark mode</button></nav>
+</header>
+<main>
+<h1>Library books</h1>
+<div class="tools">
+  <label>Search by title <input id="search" type="search"></label>
+  <label>Category <select id="cat"><option value="">All</option><option>Computing</option><option>Security</option><option>Mathematics</option></select></label>
+</div>
+<p id="count" aria-live="polite"></p>
+<section class="grid">
+  <article class="book" data-cat="Computing">
+    <img src="images/computing.svg" alt="Computing book cover">
+    <h3>Data Structures</h3><p>Computing, shelf A-12</p>
+    <p class="ok">Available</p>
+    <button class="reserve" >Reserve</button>
+  </article>
+  <article class="book" data-cat="Computing">
+    <img src="images/computing.svg" alt="Computing book cover">
+    <h3>Computer Networks</h3><p>Computing, shelf A-07</p>
+    <p class="out">Issued</p>
+    <button class="reserve" disabled>Reserve</button>
+  </article>
+  <article class="book" data-cat="Security">
+    <img src="images/security.svg" alt="Security book cover">
+    <h3>Cyber Security Basics</h3><p>Security, shelf B-03</p>
+    <p class="ok">Available</p>
+    <button class="reserve" >Reserve</button>
+  </article>
+  <article class="book" data-cat="Security">
+    <img src="images/security.svg" alt="Security book cover">
+    <h3>Applied Cryptography</h3><p>Security, shelf B-09</p>
+    <p class="ok">Available</p>
+    <button class="reserve" >Reserve</button>
+  </article>
+  <article class="book" data-cat="Mathematics">
+    <img src="images/mathematics.svg" alt="Mathematics book cover">
+    <h3>Calculus</h3><p>Mathematics, shelf C-15</p>
+    <p class="out">Issued</p>
+    <button class="reserve" disabled>Reserve</button>
+  </article>
+  <article class="book" data-cat="Mathematics">
+    <img src="images/mathematics.svg" alt="Mathematics book cover">
+    <h3>Linear Algebra</h3><p>Mathematics, shelf C-02</p>
+    <p class="ok">Available</p>
+    <button class="reserve" >Reserve</button>
+  </article>
+</section>
+<dialog id="popup"><p id="msg"></p><form method="dialog"><button>Close</button></form></dialog>
+</main>
+<footer><p>ShelfFinder campus library. AICT project by M. Bilal (245369).</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
